@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-21T12:10:04.699Z",
+  "checkedAt": "2026-12-28T13:29:11.595Z",
   "region": "HR",
-  "videos": 5967,
-  "entries": 97815,
-  "apiCalls": 120,
+  "videos": 6005,
+  "entries": 98461,
+  "apiCalls": 121,
   "verdicts": {
-    "ok": 93004,
-    "gone": 4262,
-    "region:not-allowed": 226,
+    "ok": 93573,
+    "gone": 4319,
+    "region:not-allowed": 245,
     "region:blocked": 158,
     "not-public": 147,
-    "region:restricted": 18
+    "region:restricted": 19
   },
   "problems": [
     {
@@ -518,6 +518,174 @@
       "verdict": "gone"
     },
     {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=au",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=br",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=ca",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=de",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=es",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=fr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=gb",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=hr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=ie",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=in",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=it",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=mx",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=nl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=nz",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=pl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=rs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=se",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0021973",
+      "type": "movie",
+      "ytId": "o-GDbxHdPJQ",
+      "rank": 0,
+      "root": "docs/region=us",
+      "verdict": "gone"
+    },
+    {
       "id": "tt0023694",
       "type": "movie",
       "ytId": "4iG4V4Swkcc",
@@ -3710,6 +3878,166 @@
       "verdict": "gone"
     },
     {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs",
+      "verdict": "region:restricted"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=au",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=br",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=ca",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=de",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=es",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=gb",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=hr",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=ie",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=in",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=it",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=mx",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=nl",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=nz",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=pl",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=rs",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=se",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=tr",
+      "verdict": "region:not-allowed"
+    },
+    {
+      "id": "tt0069281",
+      "type": "movie",
+      "ytId": "YkxcddXoKpo",
+      "rank": 0,
+      "root": "docs/region=us",
+      "verdict": "region:not-allowed"
+    },
+    {
       "id": "tt0069409",
       "type": "movie",
       "ytId": "HK3vsae07ek",
@@ -4841,6 +5169,174 @@
       "id": "tt0081457",
       "type": "movie",
       "ytId": "kgvQeX41P-s",
+      "rank": 0,
+      "root": "docs/region=us",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=au",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=br",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=ca",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=de",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=es",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=fr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=gb",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=hr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=ie",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=in",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=it",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=mx",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=nl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=nz",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=pl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=rs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=se",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
+      "rank": 0,
+      "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0081763",
+      "type": "movie",
+      "ytId": "bG1BHu9qjIE",
       "rank": 0,
       "root": "docs/region=us",
       "verdict": "gone"
@@ -10982,6 +11478,62 @@
       "verdict": "gone"
     },
     {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=au",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=ca",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=nl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=nz",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0118897",
+      "type": "movie",
+      "ytId": "EMLKPppYBig",
+      "rank": 0,
+      "root": "docs/region=us",
+      "verdict": "gone"
+    },
+    {
       "id": "tt0118941",
       "type": "movie",
       "ytId": "pXkbXyUhYRw",
@@ -11342,166 +11894,6 @@
       "verdict": "region:not-allowed"
     },
     {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=au",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=br",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=ca",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=de",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=es",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=fr",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=gb",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=hr",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=ie",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=in",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=it",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=jp",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=mx",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=nl",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=nz",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=pl",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=rs",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=se",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=tr",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0163692",
-      "type": "movie",
-      "ytId": "rz3CBsujGqs",
-      "rank": 0,
-      "root": "docs/region=us",
-      "verdict": "gone"
-    },
-    {
       "id": "tt0168575",
       "type": "movie",
       "ytId": "OEdHFwPdSdg",
@@ -11978,174 +12370,6 @@
       "type": "movie",
       "ytId": "FdMIcj01WFU",
       "rank": 0,
-      "root": "docs/region=us",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=au",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=br",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=ca",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=de",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=es",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=fr",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=gb",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=hr",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=ie",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=in",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=it",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=jp",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=mx",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=nl",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=nz",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=pl",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=rs",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=se",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
-      "root": "docs/region=tr",
-      "verdict": "gone"
-    },
-    {
-      "id": "tt0183891",
-      "type": "movie",
-      "ytId": "7YUPUoPNogE",
-      "rank": 1,
       "root": "docs/region=us",
       "verdict": "gone"
     },
@@ -14392,9 +14616,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=au",
       "verdict": "gone"
     },
     {
@@ -14408,9 +14648,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=br",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=br",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=ca",
       "verdict": "gone"
     },
     {
@@ -14424,9 +14680,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=de",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=de",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=es",
       "verdict": "gone"
     },
     {
@@ -14440,9 +14712,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=fr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=fr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=gb",
       "verdict": "gone"
     },
     {
@@ -14456,9 +14744,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=hr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=hr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=ie",
       "verdict": "gone"
     },
     {
@@ -14472,9 +14776,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=in",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=in",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=it",
       "verdict": "gone"
     },
     {
@@ -14488,9 +14808,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=mx",
       "verdict": "gone"
     },
     {
@@ -14504,9 +14840,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=nl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=nl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=nz",
       "verdict": "gone"
     },
     {
@@ -14520,9 +14872,25 @@
     {
       "id": "tt0843287",
       "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=pl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
       "root": "docs/region=pl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=rs",
       "verdict": "gone"
     },
     {
@@ -14536,8 +14904,8 @@
     {
       "id": "tt0843287",
       "type": "movie",
-      "ytId": "dj97z90b33U",
-      "rank": 2,
+      "ytId": "36Asus19r7g",
+      "rank": 0,
       "root": "docs/region=se",
       "verdict": "gone"
     },
@@ -14546,7 +14914,31 @@
       "type": "movie",
       "ytId": "dj97z90b33U",
       "rank": 2,
+      "root": "docs/region=se",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
       "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "dj97z90b33U",
+      "rank": 2,
+      "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt0843287",
+      "type": "movie",
+      "ytId": "36Asus19r7g",
+      "rank": 0,
+      "root": "docs/region=us",
       "verdict": "gone"
     },
     {
@@ -21387,6 +21779,174 @@
       "ytId": "AFvrN9js6pY",
       "rank": 0,
       "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=au",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=br",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=ca",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=de",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=es",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=fr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=gb",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=hr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=ie",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=in",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=it",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=mx",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=nl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=nz",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=pl",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=rs",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=se",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=tr",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt1552214",
+      "type": "movie",
+      "ytId": "8Qg-1x9Y6Qg",
+      "rank": 0,
+      "root": "docs/region=us",
       "verdict": "gone"
     },
     {
@@ -35027,6 +35587,62 @@
       "ytId": "qebNms0HTbA",
       "rank": 0,
       "root": "docs/region=us",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=au",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=br",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=es",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=in",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=jp",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=mx",
+      "verdict": "gone"
+    },
+    {
+      "id": "tt7226254",
+      "type": "movie",
+      "ytId": "TslKVmjjFTM",
+      "rank": 0,
+      "root": "docs/region=nz",
       "verdict": "gone"
     },
     {
